@@ -1,0 +1,54 @@
+index.html
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>For Someone Special</title>
+
+  <style>
+    body{
+      background: black;
+      color: white;
+      text-align: center;
+      font-family: Arial;
+      padding-top: 120px;
+    }
+
+    h1{
+      font-size: 50px;
+    }
+
+    p{
+      font-size: 22px;
+    }
+
+    button{
+      padding: 15px 25px;
+      font-size: 18px;
+      border-radius: 20px;
+      border: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Hey You 🌙</h1>
+
+  <p>
+    This website is for someone special.
+  </p>
+
+  <button onclick="showMessage()">
+    Click Me
+  </button>
+
+  <script>
+    function showMessage(){
+      alert("You make my days better 😭✨");
+    }
+  </script>
+
+</body>
+
+</html>
